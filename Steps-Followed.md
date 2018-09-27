@@ -16,3 +16,7 @@
 1. The extracted hashtags and urls are moved to the spark hadoop folder
 2. Then we ran the wordcount problem on those files and stored them in a output files (sparkhash and sparkurls)
 
+**GitHub link :-**
+
+***
+This is the link where all the log and output files where stored.
