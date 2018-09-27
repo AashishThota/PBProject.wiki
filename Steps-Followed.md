@@ -14,7 +14,7 @@
 6. The output is stored in a file
 7. Collected log files (syslog1,syslog2,syslog3)
 
-**SPARK :- **
+**SPARK  :-**
 
 ***
 1. The extracted hashtags and urls are moved to the spark hadoop folder
