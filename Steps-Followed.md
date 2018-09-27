@@ -7,6 +7,7 @@
 3. Extracted Hashtags and URLs from the tweets using "jq" command :- it is a command liine JSON processor.
 
 **jq .entitites.hashtags[].text twitter_data.JSON > Hashtags.txt**
+
 **jq .entities.urls[].url twitter_data.JSON > urls.txt**
 
 4. stored the extracted hashtags and urls in hadoop directory 
